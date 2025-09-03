@@ -1,0 +1,34 @@
+# data file for the Fltk User Interface Designer (fluid)
+version 1.0308
+header_name {.h}
+code_name {.cpp}
+class FluidMainWindow {open
+} {
+  Function {make_window()} {open
+  } {
+    Fl_Window main_window {
+      label {cb mandelbrot set} open
+      xywh {1056 330 695 470} type Double resizable visible
+    } {
+      Fl_Group {} {open
+        xywh {5 5 215 460} box DOWN_BOX
+      } {
+        Fl_Button btn_refresh {
+          label refresh
+          xywh {10 10 205 35}
+        }
+        Fl_Box {} {
+          label label
+          xywh {10 156 205 301} hide resizable
+        }
+        Fl_Spinner iteration_spinner {
+          label {spinner:} selected
+          xywh {10 55 200 25} maximum 200000 step 50 value 50
+        }
+      }
+      Fl_Pack main_pack {open
+        xywh {225 5 465 460} resizable
+      } {}
+    }
+  }
+}
